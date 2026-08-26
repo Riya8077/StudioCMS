@@ -25,3 +25,4 @@ function studiocms_enqueue_assets() {
 }
 
 add_action( 'wp_enqueue_scripts', 'studiocms_enqueue_assets' );
+require_once get_template_directory() . '/inc/post-types.php';
